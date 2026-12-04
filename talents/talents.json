@@ -167,10 +167,10 @@
     ]
   },
   {
-    "slug": "anuki-sharia",
+    "slug": "ani-sharia",
     "name": {
-      "ka": "ანუკი შარია",
-      "en": "Anuki Sharia"
+      "ka": "ანი შარია",
+      "en": "Ani Sharia"
     },
     "gender": "female",
     "birthDate": "2000-10-31",
@@ -183,11 +183,11 @@
       "en": "Theatre:\nDavid Kldiashvili — “Irine’s Happiness”, Irine (dir. Giorgi Kashia)\nFederico García Lorca — “The House of Bernarda Alba”, Martirio (dir. Giorgi Kashia)\n“Savane” (after Shadiman Shamanadze’s “Once Only, and That in a Dream”), Darejan (dir. Giorgi Sikharulidze)\nVazha-Pshavela — “Host and Guest”, Aghaza (dir. Giorgi Sikharulidze) — Best Actress award, 5th Nodar Dumbadze International Theatre Festival\n“Mozart and Salieri”, Imp (dir. Koko Roinishvili)\n“Family”, Mari (dir. Tinatin Tsuladze)\n“Friday”, Maka Gloveli (dir. Tinatin Tsuladze)\nFilm:\n“Ephemeral” — short film, Tata (dir. Misha Merabishvili)"
     },
     "photos": [
-      "talents/anuki-sharia/1.jpg",
-      "talents/anuki-sharia/2.jpg",
-      "talents/anuki-sharia/3.jpg",
-      "talents/anuki-sharia/4.jpg",
-      "talents/anuki-sharia/5.jpg"
+      "talents/ani-sharia/1.jpg",
+      "talents/ani-sharia/2.jpg",
+      "talents/ani-sharia/3.jpg",
+      "talents/ani-sharia/4.jpg",
+      "talents/ani-sharia/5.jpg"
     ]
   },
   {
@@ -321,18 +321,24 @@
     },
     "skills": {
       "ka": [
+        "თეატრალური მსახიობობა",
         "კამერის წინ მუშაობა",
         "იმპროვიზაცია",
         "მონოლოგზე მუშაობა",
         "პერსონაჟის ფსიქოლოგიური ანალიზი",
-        "ფიზიკური თეატრი"
+        "ფიზიკური თეატრის ელემენტები",
+        "გუნდური მუშაობა",
+        "სხვადასხვა ჟანრსა და რეჟისორულ სტილთან ადაპტაცია"
       ],
       "en": [
+        "Stage acting",
         "On-camera work",
         "Improvisation",
         "Monologue work",
         "Psychological character analysis",
-        "Physical theatre"
+        "Physical theatre elements",
+        "Teamwork",
+        "Adapting to different genres and directing styles"
       ]
     },
     "bio": {
@@ -344,8 +350,8 @@
       "en": "shuQi Production — 3-month film acting course\nShota Rustaveli Theatre and Film Georgian State University — Acting\n2017–2020 — Et Cetera theatre studio"
     },
     "experience": {
-      "ka": "თეატრი — მ. თუმანიშვილის სახელობის კინომსახიობთა თეატრი (2021–დღემდე):\n„რობერტო ზუკო“ — რობერტო ზუკო, მთავარი როლი\n„ირინეს ბედნიერება“ — პავლე როდამიშვილი (რეჟ. გიორგი კაშია) — Best Teamwork Play, საერთაშორისო ფესტივალი\n„ზვავი“ — ბიჭი, მთავარი როლი\n„ცხენები ფანჯრებში“ — ბიჭი / ქმარი\n„წასული (Gone)“\nსხვა: „ცეცხლი (FIRE)“, „EXODUS“ (მიხეილ ჩარკვიანის პროექტი), „ივონა, ბურგუნდიის პრინცესა“, „მასპინძელი და სტუმარი“, „პიერო“ — Etude International Festival\nკინო და ტელევიზია:\n„Inner Blooming Springs“ — დოკუმენტური ფილმი, მონაწილე\n„Last Season“ — სატელევიზიო სერიალი (დაგეგმილი)",
-      "en": "Theatre — M. Tumanishvili Film Actors Theatre (2021–present):\n“Roberto Zucco” — Roberto Zucco, lead role\n“Irine’s Happiness” — Pavle Rodamishvili (dir. Giorgi Kashia) — Best Teamwork Play at an international festival\n“Avalanche” — the Boy, lead role\n“Horses at the Window” — Boy / Husband\n“Gone”\nOther: “FIRE”, “EXODUS” (a Mikheil Charkviani project), “Ivona, Princess of Burgundia”, “Host and Guest”, “Pierrot” — Etude International Festival\nFilm and TV:\n“Inner Blooming Springs” — documentary, participant\n“Last Season” — TV series (upcoming)"
+      "ka": "თეატრი — მ. თუმანიშვილის სახელობის კინომსახიობთა თეატრი (2021–დღემდე):\n„რობერტო ზუკო“ — რობერტო ზუკო, მთავარი როლი\n„ირინეს ბედნიერება“ — პავლე როდამიშვილი (რეჟ. გიორგი კაშია) — Best Teamwork Play, საერთაშორისო ფესტივალი\n„ზვავი“ — ბიჭი, მთავარი როლი\n„ცხენები ფანჯრებში“ — ბიჭი / ქმარი\n„წასული (Gone)“\nსხვა: „ცეცხლი (FIRE)“, „EXODUS“ (მიხეილ ჩარკვიანის პროექტი), „ივონა, ბურგუნდიის პრინცესა“, „მასპინძელი და სტუმარი“, „პიერო“ — Etude International Festival (შოთა რუსთაველის თეატრისა და კინოს სახელმწიფო უნივერსიტეტი)\nკინო და ტელევიზია:\n„Inner Blooming Springs“ — დოკუმენტური ფილმი, მონაწილე\n„Last Season“ — სატელევიზიო სერიალი (დაგეგმილი)",
+      "en": "Theatre — M. Tumanishvili Film Actors Theatre (2021–present):\n“Roberto Zucco” — Roberto Zucco, lead role\n“Irine’s Happiness” — Pavle Rodamishvili (dir. Giorgi Kashia) — Best Teamwork Play at an international festival\n“Avalanche” — the Boy, lead role\n“Horses at the Window” — Boy / Husband\n“Gone”\nOther: “FIRE”, “EXODUS” (a Mikheil Charkviani project), “Ivona, Princess of Burgundia”, “Host and Guest”, “Pierrot” — Etude International Festival (Shota Rustaveli Theatre and Film University)\nFilm and TV:\n“Inner Blooming Springs” — documentary, participant\n“Last Season” — TV series (upcoming)"
     },
     "photos": [
       "talents/luka-chibukhaia/1.jpg",
