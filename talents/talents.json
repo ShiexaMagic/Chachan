@@ -165,5 +165,341 @@
       "talents/dachi-kartvelishvili/6.jpg",
       "talents/dachi-kartvelishvili/7.jpg"
     ]
+  },
+  {
+    "slug": "anuki-sharia",
+    "name": {
+      "ka": "ანუკი შარია",
+      "en": "Anuki Sharia"
+    },
+    "gender": "female",
+    "birthDate": "2000-10-31",
+    "education": {
+      "ka": "შოთა რუსთაველის თეატრისა და კინოს სახელმწიფო უნივერსიტეტი — სამსახიობო ხელოვნების ბაკალავრიატი",
+      "en": "Shota Rustaveli Theatre and Film Georgian State University — BA in Acting"
+    },
+    "experience": {
+      "ka": "თეატრი:\nდავით კლდიაშვილი — „ირინეს ბედნიერება“, ირინე (რეჟ. გიორგი კაშია)\nფედერიკო გარსია ლორკა — „ბერნარდა ალბას სახლი“, მარტირიო (რეჟ. გიორგი კაშია)\n„სავანე“ (შადიმან შამანაძის „ერთხელ მხოლოდ, ისიც ძილში“ მიხედვით), დარეჟანი (რეჟ. გიორგი სიხარულიძე)\nვაჟა-ფშაველა — „სტუმარ-მასპინძელი“, აღაზა (რეჟ. გიორგი სიხარულიძე) — ნოდარ დუმბაძის V საერთაშორისო თეატრალური ფესტივალის საუკეთესო მსახიობი ქალის ჯილდო\n„მოცარტი და სალიერი“, ჭინკა (რეჟ. კოკო როინიშვილი)\n„ოჯახი“, მარი (რეჟ. თინათინ წულაძე)\n„პარასკევი“, მაკა გლოველი (რეჟ. თინათინ წულაძე)\nკინო:\n„Ephemeral“ — მოკლემეტრაჟიანი ფილმი, თათა (რეჟ. მიშა მერაბიშვილი)",
+      "en": "Theatre:\nDavid Kldiashvili — “Irine’s Happiness”, Irine (dir. Giorgi Kashia)\nFederico García Lorca — “The House of Bernarda Alba”, Martirio (dir. Giorgi Kashia)\n“Savane” (after Shadiman Shamanadze’s “Once Only, and That in a Dream”), Darejan (dir. Giorgi Sikharulidze)\nVazha-Pshavela — “Host and Guest”, Aghaza (dir. Giorgi Sikharulidze) — Best Actress award, 5th Nodar Dumbadze International Theatre Festival\n“Mozart and Salieri”, Imp (dir. Koko Roinishvili)\n“Family”, Mari (dir. Tinatin Tsuladze)\n“Friday”, Maka Gloveli (dir. Tinatin Tsuladze)\nFilm:\n“Ephemeral” — short film, Tata (dir. Misha Merabishvili)"
+    },
+    "photos": [
+      "talents/anuki-sharia/1.jpg",
+      "talents/anuki-sharia/2.jpg",
+      "talents/anuki-sharia/3.jpg",
+      "talents/anuki-sharia/4.jpg",
+      "talents/anuki-sharia/5.jpg"
+    ]
+  },
+  {
+    "slug": "giorgi-okruashvili",
+    "name": {
+      "ka": "გიორგი ოქრუაშვილი",
+      "en": "Giorgi Okruashvili"
+    },
+    "gender": "male",
+    "birthYear": 1992,
+    "height": 185,
+    "weight": 75,
+    "skills": {
+      "ka": [
+        "ცეკვა",
+        "სიმღერა",
+        "მანქანის მართვა",
+        "ცხენით ჯირითი",
+        "ცურვა",
+        "ფეხბურთი",
+        "ბილიარდი",
+        "ბადმინტონი",
+        "ჩოგბურთი"
+      ],
+      "en": [
+        "Dance",
+        "Singing",
+        "Driving",
+        "Horse riding",
+        "Swimming",
+        "Football",
+        "Billiards",
+        "Badminton",
+        "Tennis"
+      ]
+    },
+    "education": {
+      "ka": "2017 — შოთა რუსთაველის თეატრისა და კინოს სახელმწიფო უნივერსიტეტი, მუსიკალური თეატრის სამსახიობო ფაკულტეტი",
+      "en": "2017 — Shota Rustaveli Theatre and Film Georgian State University, Musical Theatre Acting"
+    },
+    "experience": {
+      "ka": "2016 წლიდან — ნოდარ დუმბაძის სახელობის მოზარდ მაყურებელთა თეატრის მსახიობი\nკინო — რეკლამები, სერიალები და ფილმები (ეპიზოდური როლები)",
+      "en": "Since 2016 — actor at the Nodar Dumbadze Youth Theatre\nScreen — commercials, TV series and films (episodic roles)"
+    },
+    "photos": [
+      "talents/giorgi-okruashvili/1.jpg",
+      "talents/giorgi-okruashvili/2.jpg",
+      "talents/giorgi-okruashvili/3.jpg",
+      "talents/giorgi-okruashvili/4.jpg",
+      "talents/giorgi-okruashvili/5.jpg",
+      "talents/giorgi-okruashvili/6.jpg",
+      "talents/giorgi-okruashvili/7.jpg"
+    ]
+  },
+  {
+    "slug": "tinatin-machavariani",
+    "name": {
+      "ka": "თინათინ მაჭავარიანი",
+      "en": "Tinatin Machavariani"
+    },
+    "gender": "female",
+    "city": {
+      "ka": "თბილისი",
+      "en": "Tbilisi"
+    },
+    "languages": {
+      "ka": [
+        "ქართული (მშობლიური)",
+        "ინგლისური (თავისუფლად)",
+        "რუსული (თავისუფლად)",
+        "გერმანული (საშუალოდ)"
+      ],
+      "en": [
+        "Georgian (native)",
+        "English (fluent)",
+        "Russian (fluent)",
+        "German (intermediate)"
+      ]
+    },
+    "skills": {
+      "ka": [
+        "პერსონაჟზე მუშაობა",
+        "ხმის მოდულაცია",
+        "იმპროვიზაცია",
+        "მთხრობელობა",
+        "საჯარო გამოსვლა"
+      ],
+      "en": [
+        "Character development",
+        "Voice modulation",
+        "Improvisation",
+        "Storytelling",
+        "Public speaking"
+      ]
+    },
+    "bio": {
+      "ka": "მთავარი პროტაგონისტი სრულმეტრაჟიან დოკუმენტურ ფილმში, რომელიც პოლიტიკას, პროტესტს, ადამიანის უფლებებსა და მათ გავლენას ადამიანზე იკვლევს. აქვს კამერის წინ მუშაობის, სამსახიობო და თვითგამოხატვის ვორქშოფების გამოცდილება.",
+      "en": "Main protagonist of a full-length documentary exploring politics, protests, human rights and their impact on individuals. Experienced in on-camera work, acting and self-expression workshops."
+    },
+    "experience": {
+      "ka": "2024–2025 — მთავარი პროტაგონისტი, სრულმეტრაჟიანი დოკუმენტური ფილმი (დამოუკიდებელი რეჟისორის პროექტი)\n2025 — სპეციალური სტუმარი და Q&A სპიკერი, ბერლინალე\n2025 — სპეციალური სტუმარი და Q&A სპიკერი, ქუთაისის კინოფესტი\n2025 — სპეციალური სტუმარი და Q&A სპიკერი, თბილისის კინოფესტი",
+      "en": "2024–2025 — Main protagonist, full-length documentary (solo filmmaker project)\n2025 — Guest star & Q&A speaker, Berlinale\n2025 — Guest star & Q&A speaker, Kutaisi Kino-fest\n2025 — Guest star & Q&A speaker, Tbilisi Kino-fest"
+    },
+    "photos": [
+      "talents/tinatin-machavariani/1.jpg",
+      "talents/tinatin-machavariani/2.jpg",
+      "talents/tinatin-machavariani/3.jpg",
+      "talents/tinatin-machavariani/4.jpg",
+      "talents/tinatin-machavariani/5.jpg"
+    ],
+    "cv": "talents/tinatin-machavariani/cv.pdf"
+  },
+  {
+    "slug": "luka-chibukhaia",
+    "name": {
+      "ka": "ლუკა ჩიბუხაია",
+      "en": "Luka Chibukhaia"
+    },
+    "gender": "male",
+    "languages": {
+      "ka": [
+        "ქართული (მშობლიური)",
+        "რუსული (კარგად)",
+        "ინგლისური (საშუალოდ / კარგად)"
+      ],
+      "en": [
+        "Georgian (native)",
+        "Russian (good)",
+        "English (intermediate / good)"
+      ]
+    },
+    "skills": {
+      "ka": [
+        "კამერის წინ მუშაობა",
+        "იმპროვიზაცია",
+        "მონოლოგზე მუშაობა",
+        "პერსონაჟის ფსიქოლოგიური ანალიზი",
+        "ფიზიკური თეატრი"
+      ],
+      "en": [
+        "On-camera work",
+        "Improvisation",
+        "Monologue work",
+        "Psychological character analysis",
+        "Physical theatre"
+      ]
+    },
+    "bio": {
+      "ka": "პროფესიონალი მსახიობი 20-ზე მეტი თეატრალური სპექტაკლისა და პროექტის გამოცდილებით. 2021 წლიდან მ. თუმანიშვილის სახელობის კინომსახიობთა თეატრის დასის წევრია. დაინტერესებულია კლასიკური და თანამედროვე დრამატურგიით, კინოთი და თანამედროვე საშემსრულებლო ხელოვნებით.",
+      "en": "Professional actor with more than 20 theatre productions and projects. A member of the M. Tumanishvili Film Actors Theatre company since 2021. Interested in classical and contemporary drama, cinema and contemporary performance."
+    },
+    "education": {
+      "ka": "shuQi Production — 3-თვიანი კინოსამსახიობო კურსი\nშოთა რუსთაველის თეატრისა და კინოს სახელმწიფო უნივერსიტეტი — სამსახიობო მიმართულება\n2017–2020 — თეატრ-სტუდია „Et Cetera“",
+      "en": "shuQi Production — 3-month film acting course\nShota Rustaveli Theatre and Film Georgian State University — Acting\n2017–2020 — Et Cetera theatre studio"
+    },
+    "experience": {
+      "ka": "თეატრი — მ. თუმანიშვილის სახელობის კინომსახიობთა თეატრი (2021–დღემდე):\n„რობერტო ზუკო“ — რობერტო ზუკო, მთავარი როლი\n„ირინეს ბედნიერება“ — პავლე როდამიშვილი (რეჟ. გიორგი კაშია) — Best Teamwork Play, საერთაშორისო ფესტივალი\n„ზვავი“ — ბიჭი, მთავარი როლი\n„ცხენები ფანჯრებში“ — ბიჭი / ქმარი\n„წასული (Gone)“\nსხვა: „ცეცხლი (FIRE)“, „EXODUS“ (მიხეილ ჩარკვიანის პროექტი), „ივონა, ბურგუნდიის პრინცესა“, „მასპინძელი და სტუმარი“, „პიერო“ — Etude International Festival\nკინო და ტელევიზია:\n„Inner Blooming Springs“ — დოკუმენტური ფილმი, მონაწილე\n„Last Season“ — სატელევიზიო სერიალი (დაგეგმილი)",
+      "en": "Theatre — M. Tumanishvili Film Actors Theatre (2021–present):\n“Roberto Zucco” — Roberto Zucco, lead role\n“Irine’s Happiness” — Pavle Rodamishvili (dir. Giorgi Kashia) — Best Teamwork Play at an international festival\n“Avalanche” — the Boy, lead role\n“Horses at the Window” — Boy / Husband\n“Gone”\nOther: “FIRE”, “EXODUS” (a Mikheil Charkviani project), “Ivona, Princess of Burgundia”, “Host and Guest”, “Pierrot” — Etude International Festival\nFilm and TV:\n“Inner Blooming Springs” — documentary, participant\n“Last Season” — TV series (upcoming)"
+    },
+    "photos": [
+      "talents/luka-chibukhaia/1.jpg",
+      "talents/luka-chibukhaia/2.jpg"
+    ]
+  },
+  {
+    "slug": "mari-zhvania",
+    "name": {
+      "ka": "მარი ჟვანია",
+      "en": "Mari Zhvania"
+    },
+    "role": {
+      "ka": "კინომსახიობი",
+      "en": "Film actress"
+    },
+    "gender": "female",
+    "city": {
+      "ka": "თბილისი",
+      "en": "Tbilisi"
+    },
+    "height": 179,
+    "weight": 64,
+    "eyeColor": {
+      "ka": "თხილისფერი",
+      "en": "Hazel"
+    },
+    "hairColor": {
+      "ka": "ღია ყავისფერი",
+      "en": "Light brown"
+    },
+    "languages": {
+      "ka": [
+        "ქართული (მშობლიური)",
+        "რუსული (თავისუფლად)",
+        "ინგლისური (ძალიან კარგად)"
+      ],
+      "en": [
+        "Georgian (native)",
+        "Russian (fluent)",
+        "English (very good)"
+      ]
+    },
+    "skills": {
+      "ka": [
+        "მანქანის მართვა"
+      ],
+      "en": [
+        "Driving"
+      ]
+    },
+    "bio": {
+      "ka": "კინომსახიობი, ეკრანული სამსახიობო ხელოვნებისა და კინოწარმოების განათლებით. აქვს მოკლემეტრაჟიან და სრულმეტრაჟიან ფილმებში, თეატრში, რეკლამასა და მუსიკალურ კლიპებში მუშაობის გამოცდილება. სათამაშო ასაკი: 35–50.",
+      "en": "Film actress trained in screen acting and film production, with experience in short films, feature films, theatre, commercials and music videos. Playing age: 35–50."
+    },
+    "education": {
+      "ka": "2026 — shuQi Production, კინოსამსახიობო კურსი\n2025 — Factory 42 (ლევან წულაძე), სამსახიობო კურსი\n2025 — ქართულ-ამერიკული კინოაკადემია, კინოსამსახიობო კურსი\n2024 — ქართულ-ამერიკული კინოაკადემია, კინოწარმოება",
+      "en": "2026 — shuQi Production, screen acting\n2025 — Factory 42 by Levan Tsuladze, acting\n2025 — Georgian-American Film Academy, screen acting\n2024 — Georgian-American Film Academy, film production"
+    },
+    "experience": {
+      "ka": "სრულმეტრაჟიანი ფილმები:\n„Revenge of Orpheus“ — მთავარი როლი (რეჟ. ავთანდილ დრუიდი), წარმოებაში\n„Observer“ — მთავარი როლი (რეჟ. ლევან გელაშვილი), პოსტ-პროდაქშენი\nმოკლემეტრაჟიანი ფილმები:\n„Unserious Girl“ — მთავარი როლი (რეჟ. თინათინ გაბუნია)\n„Constant Zone“ — მთავარი როლი (რეჟ. ჯონი მესაბლიშვილი), ფესტივალები\n„Great Listener“ — მთავარი როლი (რეჟ. ბექა გიორგაძე)\n„მაგდა“ (სადიპლომო ფილმი) — მთავარი როლი (რეჟ. ლევან ბუაძე)\n„The Empath“ — მეორეხარისხოვანი როლი (რეჟ. თეკლა კელაურიძე), ფესტივალები\n„Fur“ — მეორეხარისხოვანი როლი (რეჟ. სტას მალკოვი), ფესტივალები\n„Next, Please“ — მეორეხარისხოვანი როლი (რეჟ. გიორგი მოსიაშვილი)\nთეატრი:\n„სამოქალაქო ქორწინება“ — მთავარი როლი (რეჟ. ლევან წულაძე), სადიპლომო სპექტაკლი\nრეკლამა:\nიმედი L — მთავარი როლი\nმუსიკალური კლიპები:\n„აგმანელა“ — მთავარი როლი (ლაშა მეუნარგია)\n„My Heart Beats“ — მეორეხარისხოვანი როლი (ლაშა მეუნარგია)",
+      "en": "Feature films:\n“Revenge of Orpheus” — lead (dir. Avtandil Druid), in production\n“Observer” — lead (dir. Levan Gelashvili), post-production\nShort films:\n“Unserious Girl” — lead (dir. Tinatin Gabunia)\n“Constant Zone” — lead (dir. Joni Mesablishvili), festival circuit\n“Great Listener” — lead (dir. Beka Giorgadze)\n“Magda” (graduation film) — lead (dir. Levan Buadze)\n“The Empath” — supporting (dir. Tekla Kelauridze), festival circuit\n“Fur” — supporting (dir. Stas Malkov), festival circuit\n“Next, Please” — supporting (dir. Giorgi Mosiashvili)\nTheatre:\n“Civil Marriage” — lead (dir. Levan Tsuladze), graduation play\nCommercial:\nImedi L insurance — lead\nMusic videos:\n“Agmanela” — lead (Lasha Meunargia)\n“My Heart Beats” — supporting (Lasha Meunargia)"
+    },
+    "photos": [
+      "talents/mari-zhvania/1.jpg",
+      "talents/mari-zhvania/2.jpg",
+      "talents/mari-zhvania/3.jpg",
+      "talents/mari-zhvania/4.jpg",
+      "talents/mari-zhvania/5.jpg",
+      "talents/mari-zhvania/6.jpg",
+      "talents/mari-zhvania/7.jpg",
+      "talents/mari-zhvania/8.jpg",
+      "talents/mari-zhvania/9.jpg",
+      "talents/mari-zhvania/10.jpg",
+      "talents/mari-zhvania/11.jpg"
+    ],
+    "videos": [
+      "https://youtu.be/tjUmRIuz1cU"
+    ],
+    "cv": "talents/mari-zhvania/cv.pdf"
+  },
+  {
+    "slug": "mariam-khukhunaishvili",
+    "name": {
+      "ka": "მარიამ ხუხუნაიშვილი",
+      "en": "Mariam Khukhunaishvili"
+    },
+    "role": {
+      "ka": "მსახიობი, გახმოვანების არტისტი",
+      "en": "Actor & voiceover artist"
+    },
+    "gender": "female",
+    "city": {
+      "ka": "თბილისი",
+      "en": "Tbilisi"
+    },
+    "height": 161,
+    "eyeColor": {
+      "ka": "ყავისფერი",
+      "en": "Brown"
+    },
+    "hairColor": {
+      "ka": "მუქი ყავისფერი",
+      "en": "Dark brown"
+    },
+    "languages": {
+      "ka": [
+        "ქართული (მშობლიური)",
+        "ინგლისური (თავისუფლად)",
+        "რუსული (თავისუფლად)",
+        "ფრანგული (მაღალი დონე)",
+        "ესპანური (მაღალი დონე)"
+      ],
+      "en": [
+        "Georgian (native)",
+        "English (fluent)",
+        "Russian (fluent)",
+        "French (advanced)",
+        "Spanish (advanced)"
+      ]
+    },
+    "skills": {
+      "ka": [
+        "სცენური და ეკრანული სამსახიობო ხელოვნება",
+        "გახმოვანება (თხრობითი და სარეკლამო)",
+        "პერსონაჟების დუბლირება",
+        "ცეკვა",
+        "მოკლე ფორმატის კონტენტის შექმნა",
+        "მანქანის მართვა (B კატეგორია)"
+      ],
+      "en": [
+        "Stage and screen acting",
+        "Voiceover (narrative and commercial)",
+        "Character dubbing",
+        "Dance",
+        "Short-form content creation",
+        "Driving (category B)"
+      ]
+    },
+    "education": {
+      "ka": "შოთა რუსთაველის თეატრისა და კინოს სახელმწიფო უნივერსიტეტი — დრამის მსახიობის ბაკალავრიატი",
+      "en": "Shota Rustaveli Theatre and Film Georgian State University — BA in Drama Acting"
+    },
+    "experience": {
+      "ka": "კინო:\n„The Fix“ — ეპიზოდური როლი (რეჟ. გაი მოშე)\n„Casting“ — მთავარი როლი (რეჟ. ნიკა წიმაკურიძე)\n„Panopticon“ — ეპიზოდური როლი (რეჟ. გიორგი სიხარულიძე)\n„Cracked Land“ — მეორეხარისხოვანი როლი (რეჟ. ოჰად პერახი)\n„Land of Fire“ — მეორეხარისხოვანი როლი (რეჟ. რანი საარი)\nტელევიზია:\n„ჩემი ცოლის დაქალები“ — ეპიზოდური როლი (რეჟ. გიორგი ლიპონავა)\n„ჩვენ გვერდით“ — მთავარი როლი (რეჟ. დავით ჭაბაშვილი)\nთეატრი:\n„ანტიგონე“ — ისმენა (რეჟ. ნანა ხუსკივაძე)\n„თეატრი“ — ევა (რეჟ. გიზო ჟორდანია)\n„ხელის თხოვნა“ — ნატალია სტეპანოვნა (რეჟ. გიზო ჟორდანია)\n„ქარიშხალი“ — მირანდა (რეჟ. გოგა თავაძე)\n„სეილემის პროცესი“ — ბეტი (რეჟ. დიმიტრი ხვთისიაშვილი)\n„სახარება“ — გოგონა (რეჟ. გია მარგანია)\n„ჩარლის დეიდა“ — ენი (რეჟ. კახა გოგიძე)\n„ოზის ჯადოქარი“ — დოროთი (რეჟ. დავით ჩხარტიშვილი)\n„მატილდა“ — მის ჰანი (რეჟ. ლევან გვაზავა)\nგახმოვანება:\nრეკლამები, კინემატოგრაფიული თხრობა, პერსონაჟების დუბლირება და ციფრული მედია",
+      "en": "Film:\n“The Fix” — episodic (dir. Guy Moshe)\n“Casting” — lead (dir. Nika Tsimakuridze)\n“Panopticon” — episodic (dir. George Sikharulidze)\n“Cracked Land” — supporting (dir. Ohad Perach)\n“Land of Fire” — supporting (dir. Rani Saar)\nTelevision:\n“My Wife’s Girlfriends” — episodic (dir. George Liponava)\n“By Our Side” (Chven Gverdit) — lead (dir. David Chabashvili)\nTheatre:\n“Antigone” — Ismene (dir. Nana Khuskivadze)\n“The Theatre” — Eve (dir. Gizo Jordania)\n“The Marriage Proposal” — Natalia Stepanovna (dir. Gizo Jordania)\n“The Tempest” — Miranda (dir. Goga Tavadze)\n“The Crucible” — Betty (dir. Dimitri Khvtisiashvili)\n“The Gospel” — Girl (dir. Gia Margania)\n“Charley’s Aunt” — Annie (dir. Kakha Gogidze)\n“The Wizard of Oz” — Dorothy (dir. David Chkhartishvili)\n“Matilda” — Miss Honey (dir. Levan Gvazava)\nVoiceover:\nCommercials, cinematic narration, character dubbing and digital media"
+    },
+    "photos": [
+      "talents/mariam-khukhunaishvili/1.jpg",
+      "talents/mariam-khukhunaishvili/2.jpg",
+      "talents/mariam-khukhunaishvili/3.jpg",
+      "talents/mariam-khukhunaishvili/4.jpg",
+      "talents/mariam-khukhunaishvili/5.jpg"
+    ],
+    "cv": "talents/mariam-khukhunaishvili/cv.pdf"
   }
 ]
