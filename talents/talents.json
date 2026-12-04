@@ -507,5 +507,94 @@
       "talents/mariam-khukhunaishvili/5.jpg"
     ],
     "cv": "talents/mariam-khukhunaishvili/cv.pdf"
+  },
+  {
+    "slug": "nino-japaridze",
+    "name": {
+      "ka": "ნინო ჯაფარიძე",
+      "en": "Nino Japaridze"
+    },
+    "gender": "female",
+    "height": 174,
+    "weight": 60,
+    "eyeColor": {
+      "ka": "ყავისფერი",
+      "en": "Brown"
+    },
+    "hairColor": {
+      "ka": "შავი",
+      "en": "Black"
+    },
+    "languages": {
+      "ka": [
+        "ქართული (მშობლიური)",
+        "რუსული (C2)",
+        "ინგლისური (C1)",
+        "თურქული (B1)"
+      ],
+      "en": [
+        "Georgian (native)",
+        "Russian (C2)",
+        "English (C1)",
+        "Turkish (B1)"
+      ]
+    },
+    "skills": {
+      "ka": [
+        "ცურვა",
+        "როლიკებით სრიალი",
+        "ციგურებით სრიალი",
+        "მანქანის მართვა (მართვის მოწმობა)",
+        "იმპროვიზაცია",
+        "სცენარის ანალიზი",
+        "დრამატული შესრულება",
+        "სახის გამომეტყველების კონტროლი",
+        "სტრესის მართვა წნეხის ქვეშ",
+        "მრავალფუნქციური მუშაობა",
+        "საკუთარი ილეთების შესრულება (stunts)",
+        "კედელზე ცოცვა",
+        "ყვირილი ხმის დაზიანების გარეშე",
+        "კონტროლირებადი სიცილი",
+        "კონტროლირებადი ტირილი"
+      ],
+      "en": [
+        "Swimming",
+        "Roller skating",
+        "Ice skating",
+        "Driving (licence)",
+        "Improvisation",
+        "Script analysis",
+        "Dramatic performance",
+        "Facial expression control",
+        "Handling stress under pressure",
+        "Multitasking",
+        "Performing own stunts",
+        "Wall climbing",
+        "Screaming without vocal damage",
+        "Controlled laughing",
+        "Controlled crying"
+      ]
+    },
+    "bio": {
+      "ka": "სათამაშო ასაკი: 20-30.",
+      "en": "Playing age: 20-30."
+    },
+    "education": {
+      "ka": "shuQi Production - სამთვიანი სამსახიობო კურსი (მასწავლებლები: გიორგი თავართქილაძე, ვახო ჩაჩანიძე)\nდრამალაბი - სამსახიობო ხელოვნების სამთვიანი კურსი (მასწავლებლები: ნანუკა ხუსკივაძე, მერაბ ნინიძე, არჩილ ახვლედიანი, ედმონდ მინაშვილი, მინდია ესაძე)\nდრამალაბი - სამსახიობო ხელოვნების ორთვიანი კურსი (მასწავლებლები: ნანუკა ხუსკივაძე, არჩილ ახვლედიანი)",
+      "en": "shuQi Production - 3-month acting course (teachers: Giorgi Tavartkiladze, Vakho Chachanidze)\nDramaLab - 3-month acting course (teachers: Nanuka Khuskivadze, Merab Ninidze, Archil Akhvlediani, Edmond Minashvili, Mindia Esadze)\nDramaLab - 2-month acting course (teachers: Nanuka Khuskivadze, Archil Akhvlediani)"
+    },
+    "experience": {
+      "ka": "„სამი სივრცეში“ - 20-წუთიანი მოკლემეტრაჟიანი ფილმი, მთავარი როლი (პირველი სერიოზული მუშაობა კამერასთან)\n„სამი სივრცეში“ - იდენტური სცენარის მქონე ფილმი, მეორეხარისხოვანი როლი",
+      "en": "\"Three in Space\" - 20-minute short film, lead role (first serious work on camera)\n\"Three in Space\" - film with the same script, supporting role"
+    },
+    "photos": [
+      "talents/nino-japaridze/1.jpg",
+      "talents/nino-japaridze/2.jpg",
+      "talents/nino-japaridze/3.jpg",
+      "talents/nino-japaridze/4.jpg",
+      "talents/nino-japaridze/5.jpg",
+      "talents/nino-japaridze/6.jpg",
+      "talents/nino-japaridze/7.jpg"
+    ]
   }
 ]
